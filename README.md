@@ -2,6 +2,8 @@
 
 Deterministic prompt pre-processing that removes boilerplate, duplicate text, and low-entropy noise before requests reach an LLM.
 
+Built in Python for local AI, LLM, and RAG engineering workflows—designed to run offline with deterministic tests and zero paid API dependencies.
+
 ## The problem
 
 LLM prompts accumulate filler: repeated context blocks, signature lines ("Best regards"), canned phrases ("As a large language model..."), and low-entropy noise. Every redundant token costs money, adds latency, and consumes context window. Existing prompt compressors often rewrite code, break URLs, or depend on a network model. This package applies conservative, deterministic text stages and reports exactly what changed.
